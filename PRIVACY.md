@@ -4,11 +4,13 @@ Tác giả: Hue Hung, Claude & Gemini.
 
 Bộ gõ Hán Việt (trên **Android**, **Windows** và **Linux**) là dự án phi lợi nhuận, miễn phí, không quảng cáo và **không thu thập dữ liệu**.
 
-- **Những gì bạn gõ** chỉ được xử lý ngay trên máy. Ứng dụng không gửi chữ gõ, lịch sử hay bất kỳ thông tin nào đi đâu.
-- **Lịch sử chọn chữ** (để đưa chữ hay dùng lên trước) và các tùy chọn chỉ lưu cục bộ trên máy bạn (bộ nhớ riêng của app trên Android; `%APPDATA%\HanIME` trên Windows; `~/.config/HanIME` trên Linux). Ô mật khẩu và ô ở chế độ ẩn danh không được ghi nhớ.
-- **Chữ bạn gõ không bao giờ được gửi đi.** Quyền mạng chỉ dùng để kiểm tra hoặc tải bản cập nhật từ trang phát hành GitHub:
-  - Trên **Android**: chỉ khi bạn cho phép công tắc "Báo khi có bản mới" trong app (hỏi GitHub Releases vài giờ một lần lúc có Wi-Fi và tải sẵn tệp APK; không bao giờ tự cài).
-  - Trên **Windows**: chỉ khi bạn chủ động bấm nút "Kiểm tra cập nhật" trong mục Thông tin.
+- **Những gì bạn gõ** chỉ được xử lý ngay trên máy. Ứng dụng không bao giờ gửi chữ đang gõ hay lịch sử gõ đi đâu.
+- **Lịch sử chọn chữ**, **khay nhớ tạm (Clipboard)** và các tùy chọn chỉ lưu cục bộ trên máy bạn (bộ nhớ riêng của app trên Android; `%APPDATA%\HanIME` trên Windows; `~/.config/HanIME` trên Linux). Ô mật khẩu, nội dung đánh dấu nhạy cảm và ô ở chế độ ẩn danh không được ghi nhớ.
+- **Kết nối mạng** chỉ dùng cho hai việc tách biệt và đều có thể tắt bất cứ lúc nào trong Cài đặt:
+  - **Tra Đại Từ Điển Phật Học trực tuyến:** chỉ gửi đúng **một từ chữ Hán** qua HTTPS tới `hantu.wiki` khi bạn chủ động bấm giữ (Android) hoặc rê chuột dừng (Windows, Linux) để mở thẻ từ điển; không gửi trong lúc gõ và không gửi ở ô mật khẩu/ẩn danh.
+  - **Kiểm tra / tải bản cập nhật từ GitHub Releases:**
+    - Trên **Android**: mặc định bật khi có Wi-Fi (tắt trong mục **Hệ thống & Hỗ trợ**); không bao giờ tự cài.
+    - Trên **Windows**: chỉ khi bạn chủ động bấm nút "Kiểm tra cập nhật" trong mục Thông tin.
 - **Các quyền hệ thống trên Android:**
   - **Quyền thông báo** (`POST_NOTIFICATIONS`): chỉ để báo "có bản mới" ở thanh trạng thái.
   - **Quyền cài ứng dụng** (`REQUEST_INSTALL_PACKAGES`): chỉ dùng để cài bản cập nhật của chính app khi bạn chạm xác nhận; Android chỉ chấp nhận bản ký cùng khóa với bản đang cài.
