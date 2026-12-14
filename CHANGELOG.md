@@ -1,5 +1,24 @@
 # Lịch sử thay đổi
 
+## 0.2.14
+
+- **Cập nhật kho từ điển mới (HSK 2026 & kiểm định T1-T21):** nâng cấp lên 40.894 chữ đơn (phủ cả chữ hiếm Ext A-E), 171.107 từ ghép (trong đó 34.155 cụm thuật ngữ Phật học sạch kèm biến âm Nam bộ/kinh văn) và 164.439 mục từ điển ngoại tuyến; giảm hơn 4,5 MB dung lượng gói cài đặt.
+- **Tra Đại Từ Điển Phật Học trực tuyến trên cả Android, Windows và Linux:** giữ trọn cụm từ Phật học ngoại tuyến để gõ tức thì, còn lời giải Phật học đầy đủ và đối chiếu Phạm / Pāli được tải trực tuyến từ hantu.wiki khi người dùng chủ động mở thẻ từ điển (có bộ đệm RAM, tự tắt ở ô mật khẩu/ẩn danh và bật/tắt được trong Cài đặt).
+- **Thêm hàng phím số (`1-0`) trên Android:** hiển thị gọn phía trên hàng phím chữ (tự ẩn ở trang ký hiệu `?123` để tránh trùng), bấm số luôn chèn đúng chữ số kể cả khi đang soạn thế Hán; tùy chọn bật/tắt ngay trong Cài đặt.
+- **Thêm Khay nhớ tạm (Clipboard) cục bộ trên Android:** lưu tới 20 mục sao chép gần đây và 20 mục đã ghim ngay trên máy (tự bỏ qua nội dung nhạy cảm và ô mật khẩu), có chip dán nhanh 1 chạm trên thanh công cụ và nút mở khay nhớ tạm dùng được ở cả thế Hán lẫn thế Vi/EN.
+
+## 0.2.13
+
+- **Gõ liền nhiều âm tiết Hán-Việt một lần bấm Space (cả Android, Windows và Linux):** bổ sung bộ ghép câu Viterbi cho âm Hán-Việt, nối trọn các cụm 3+ âm tiết (`nhanduyenhoahop` → 因緣和合, `taamkinhbatsnhax` → 心經般若, `nammooadi'ddafphaatj` → 南無阿彌陀佛) và tự học theo thói quen chọn chữ; giới hạn dung lượng lịch sử tự học để dùng lâu dài không phình bộ nhớ.
+- **Làm mới biểu tượng ứng dụng & nâng cấp trải nghiệm bàn phím Android:**
+  - Cập nhật biểu tượng ứng dụng, biểu tượng đơn sắc (Themed Icon) và biểu tượng vector nét sắc cho các phím Shift, Xóa, Enter.
+  - Đổi nút góc trái hàng dưới thành nút `EN` chạm nhanh để bỏ/bật Telex tiếng Anh và bấm giữ để chuyển bàn phím hệ thống; hỗ trợ thêm bàn phím vật lý (USB/Bluetooth), vuốt phím cách để di chuyển con trỏ, nhãn phím Enter theo ngữ cảnh, khung phóng to phím đang chạm, chỉnh chiều cao bàn phím và bật/tắt rung ngay trong ứng dụng.
+  - Sửa lỗi nhấn Space ra chữ `null`, lỗi nhấn giữ dấu câu Trung chèn thừa khoảng trắng và tối ưu nạp phông chữ nền để mở bàn phím mượt hơn.
+- **Tăng cường bảo mật đa nền tảng (Android, Windows, Linux):**
+  - Android: bỏ ghi tên phím vào log hệ thống, bật chế độ ẩn danh cho ô mã PIN số, khóa kiểm tra tên phiên bản và giới hạn tên miền GitHub HTTPS khi tải cập nhật, chặn kết nối HTTP thường.
+  - Windows: tắt hoàn toàn biến môi trường ghi nhật ký phím thử nghiệm trong bản phát hành, cải thiện chống lọt phím ở ô mật khẩu trình duyệt/Electron và đóng băng lịch sử trong ô mật khẩu.
+  - Linux (Fcitx5): bỏ qua phím ở ô mật khẩu (`Password`), bật chế độ ẩn danh không ghi lịch sử cho ô nhạy cảm (`Sensitive`), siết quyền tệp cấu hình/lịch sử (`0700`/`0600`) và sửa an toàn tiến trình mở cửa sổ cài đặt.
+
 ## 0.2.12
 
 - **Nâng cấp lớn cho Pinyin trên cả Android, Windows và Linux:** hỗ trợ giản bính (`zg` → 中國, `wsm` → 為什麼, `nhao` → 你好), ghép câu dài thông minh theo ngữ cảnh (`woxiangquzhongguo` → 我想去中國), tự học cụm từ người dùng hay chọn và tùy chọn **Âm mơ hồ Pinyin** (7 cặp `zh/z`, `ch/c`, `sh/s`, `an/ang`, `en/eng`, `in/ing`, `n/l`) mà vẫn bảo toàn nguyên xếp hạng Hán-Việt Telex.
