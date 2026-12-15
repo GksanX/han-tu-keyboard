@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.2.16
+
+- Android kiểm tra cập nhật khi mở ứng dụng hoặc bàn phím nếu đã qua 30 phút từ lần kiểm tra gần nhất. Vẫn giữ lịch nền mỗi giờ và nút kiểm tra thủ công.
+
 ## 0.2.15
 
 - Android dùng font nén trong APK, chỉ nạp kho chữ khi dùng chế độ Hán. Mở rộng vùng chạm ở mép phím và giữ dấu cách khi ngón tay trượt nhẹ.
