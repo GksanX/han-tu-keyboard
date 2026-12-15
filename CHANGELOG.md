@@ -1,5 +1,13 @@
 # Lịch sử thay đổi
 
+## 0.2.15
+
+- Android dùng font nén trong APK, chỉ nạp kho chữ khi dùng chế độ Hán. Mở rộng vùng chạm ở mép phím và giữ dấu cách khi ngón tay trượt nhẹ.
+- Android có màn hình gõ thử và bốn nhóm cài đặt riêng. Thanh dấu câu giữ nguyên khi nhấn phím cách.
+- Khay nhớ tạm ẩn trong ô mật khẩu và khi gõ ẩn danh. Báo lỗi chỉ kèm thông tin máy và nhật ký khi bạn chọn.
+- Kiểm tra cập nhật mỗi giờ theo lịch Android. Có thể dừng và tải tiếp, cho phép dùng dữ liệu di động trong Hỗ trợ.
+- Giữ hỗ trợ Android 9 và bổ sung thư viện x86_64.
+
 ## 0.2.14
 
 - **Cập nhật kho từ điển mới (HSK 2026 & kiểm định T1-T21):** nâng cấp lên 40.894 chữ đơn (phủ cả chữ hiếm Ext A-E), 171.107 từ ghép (trong đó 34.155 cụm thuật ngữ Phật học sạch kèm biến âm Nam bộ/kinh văn) và 164.439 mục từ điển ngoại tuyến; giảm hơn 4,5 MB dung lượng gói cài đặt.

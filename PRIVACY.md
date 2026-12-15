@@ -9,7 +9,7 @@ Bộ gõ Hán Việt (trên **Android**, **Windows** và **Linux**) là dự án
 - **Kết nối mạng** chỉ dùng cho hai việc tách biệt và đều có thể tắt bất cứ lúc nào trong Cài đặt:
   - **Tra Đại Từ Điển Phật Học trực tuyến:** chỉ gửi đúng **một từ chữ Hán** qua HTTPS tới `hantu.wiki` khi bạn chủ động bấm giữ (Android) hoặc rê chuột dừng (Windows, Linux) để mở thẻ từ điển; không gửi trong lúc gõ và không gửi ở ô mật khẩu/ẩn danh.
   - **Kiểm tra / tải bản cập nhật từ GitHub Releases:**
-    - Trên **Android**: mặc định bật khi có Wi-Fi (tắt trong mục **Hệ thống & Hỗ trợ**); không bao giờ tự cài.
+    - Trên **Android**: mặc định chỉ chạy nền trên mạng không tính phí (có thể cho phép dữ liệu di động hoặc tắt trong mục **Hỗ trợ**); không bao giờ tự cài.
     - Trên **Windows**: chỉ khi bạn chủ động bấm nút "Kiểm tra cập nhật" trong mục Thông tin.
 - **Các quyền hệ thống trên Android:**
   - **Quyền thông báo** (`POST_NOTIFICATIONS`): chỉ để báo "có bản mới" ở thanh trạng thái.
