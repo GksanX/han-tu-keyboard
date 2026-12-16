@@ -66,10 +66,12 @@ Bộ gõ chữ Hán đa nền tảng (**Android** · **Windows** · **Linux `fci
 ### 1. Android (Android 9 trở lên)
 
 1. Mở [hantu.wiki/bo-go](https://hantu.wiki/bo-go) bấm **Tải APK**, hoặc tải `han-tu-ime.apk` tại mục [Releases](../../releases/latest).
-2. Mở tệp vừa tải và cho phép cài đặt ứng dụng. Nếu Google Play Protect hỏi, chọn **Chi tiết** → **Vẫn cài đặt** *(xem lý do bên dưới)*.
-3. Mở ứng dụng **Bộ gõ Hán Việt**, bấm **Bật bàn phím trong Cài đặt** → **Chọn Bộ gõ Hán Việt để gõ**.
+2. Mở tệp APK. Nếu Android hỏi quyền cài đặt từ nguồn này, hãy cấp quyền cho ứng dụng bạn dùng để mở tệp rồi xác nhận cài đặt.
+3. Mở **Bộ gõ Hán Việt**, làm theo hướng dẫn để bật bàn phím và chọn bộ gõ.
 
-> **Lưu ý về Google Play Protect:** Vì ứng dụng là bàn phím hệ thống và phân phối trực tiếp ngoài Google Play nên Play Protect có thể cảnh báo theo dấu hiệu chung. Bộ gõ xử lý hoàn toàn trên máy, chữ bạn gõ không bao giờ được gửi đi ([Chính sách quyền riêng tư](PRIVACY.md)).
+> Quyền cài đặt từ nguồn này chỉ áp dụng cho ứng dụng đang mở tệp APK. Nếu Google Play Protect báo tệp có hại, hãy dừng cài đặt.
+>
+> [Xem chính sách quyền riêng tư](PRIVACY.md).
 >
 > **Cập nhật trên Android:** bật **Báo khi có bản mới** ngay trong ứng dụng, cài đè APK mới từ Releases, hoặc thêm địa chỉ kho này vào [Obtainium](https://github.com/ImranR98/Obtainium).
 
