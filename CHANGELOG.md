@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 0.2.18
+
+- **Android:** Đổi kiểm tra cập nhật sang `latest.json` qua CDN Releases để tránh lỗi `HTTP 403` (giới hạn 60 lượt/giờ của `api.github.com`); vẫn tự tải và cài ngay trong app.
+- **Android:** Thêm lại giải thích cảnh báo Play Protect ngay cả khi gói đã tải sẵn.
+
 ## 0.2.17
 
 - **Android:** Làm mới giao diện cập nhật, thêm nút `Cài ngay` trên thông báo, bật chữ ký APK v3 (giữ nguyên khóa cài đè).
