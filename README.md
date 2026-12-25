@@ -4,7 +4,7 @@ Bộ gõ chữ Hán đa nền tảng (**Android** · **Windows** · **Linux `fci
 
 - **Tra cứu tích hợp:** Từ điển chữ Hán, từ ghép thông dụng, chiết tự và thuật ngữ Phật học tra ngay trên máy.
 - **Nguyên tắc:** Phi lợi nhuận · Miễn phí · Không quảng cáo · Chạy 100% ngoại tuyến, không thu thập dữ liệu.
-- **Tác giả:** Hue Hung, Claude & Gemini · **Trang chính:** [hantu.wiki](https://hantu.wiki) · **Trang tải:** [hantu.wiki/bo-go](https://hantu.wiki/bo-go) · **Thư viện kinh điển:** [Thư Viện Pháp Bảo (Beta)](https://thu-vien-phap-bao.pages.dev/)
+- **Tác giả:** Hue Hung, Claude & Gemini · **Trang chính:** [hantu.wiki](https://hantu.wiki) · **Trang tải:** [hantu.wiki/bo-go](https://hantu.wiki/bo-go) · **Thư viện kinh điển:** [Thư Viện Pháp Bảo](https://thuvienphapbao.com/)
 
 ---
 
@@ -54,7 +54,7 @@ Bộ gõ chữ Hán đa nền tảng (**Android** · **Windows** · **Linux `fci
 ### Trên điện thoại Android
 
 - **Phím đổi thế:** chạm để đổi **Latin ↔ Chữ Hán**; bấm giữ để đổi **Vi ↔ EN** (ở Latin) hoặc **Phồn ↔ Giản** (ở chữ Hán).
-- **Thanh gợi ý 3 tầng gọn một hàng:** hiện đồng thời âm Hán-Việt, chữ Hán (font Khải thư *LXGW WenKai* + *Jigmo*) và Pinyin; chạm **`⚙`** góc phải để mở nhanh *Phồn ↔ Giản*, *Chỉ Pinyin*, *Âm mơ hồ* (khi đang gõ chuyển thành nút tách âm `'` và mở lưới `▾`).
+- **Thanh gợi ý 3 tầng gọn một hàng:** hiện đồng thời âm Hán-Việt, chữ Hán (font Khải thư *LXGW WenKai* + *Jigmo*) và Pinyin; chạm **`⚙`** góc phải để mở nhanh *Phồn ↔ Giản*, *Pinyin*, *Mơ hồ* (khi đang gõ chuyển thành nút tách âm `'` và mở lưới `▾`).
 - **Viết tay bút lông ngoại tuyến (`✎ Vẽ`):** chạm góc trái thanh gợi ý để viết hơn 9.500 chữ Hán trên giấy điền tự cách (nhận cả sai thứ tự hoặc thiếu/thừa nét), tự chỉnh cỡ ngòi theo màn hình kèm 3 mức *Mảnh · Vừa · Đậm*.
 - **Tra từ điển ngay trên phím:** bấm giữ một ô gợi ý để xem bộ thủ, số nét, lục thư, nghĩa, nguồn gốc chữ và chiết tự từng chữ.
 - **Pinyin có dấu & dấu câu Trung văn:** bấm giữ `a e i o u v` để chọn `ā á ǎ à, ü`; dấu câu nhanh trên thanh gợi ý lúc rảnh và trang ký hiệu riêng `。，、「」『』《》…`.
