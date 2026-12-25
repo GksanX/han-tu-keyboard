@@ -69,7 +69,7 @@ Bộ gõ chữ Hán đa nền tảng (**Android** · **Windows** · **Linux `fci
 2. Mở tệp APK. Nếu Android hỏi quyền cài đặt từ nguồn này, hãy cấp quyền cho ứng dụng bạn dùng để mở tệp rồi xác nhận cài đặt.
 3. Mở **Bộ gõ Hán Việt**, làm theo hướng dẫn để bật bàn phím và chọn bộ gõ.
 
-> Quyền cài đặt từ nguồn này chỉ áp dụng cho ứng dụng đang mở tệp APK. Nếu Google Play Protect báo tệp có hại, hãy dừng cài đặt.
+> Google Play Protect có thể cảnh báo khi cài hoặc cập nhật vì đây là bàn phím, có quyền mạng và cài ngoài Google Play (chữ gõ chỉ xử lý trên máy). Nếu gặp cảnh báo, chọn **Chi tiết** → **Vẫn cài đặt**.
 >
 > [Xem chính sách quyền riêng tư](PRIVACY.md).
 >

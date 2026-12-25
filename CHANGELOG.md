@@ -2,12 +2,12 @@
 
 ## 0.2.17
 
-- **Android: làm mới giao diện cập nhật & thông báo:** hộp thoại giấy kinh đồng bộ chủ đề (hiện tiến độ tải, nút `Cài ngay` trong thông báo, bảng "Có gì mới" hỗ trợ tới 3 phiên bản gần nhất) và bật chữ ký APK Signature Scheme v3 (giữ nguyên khóa ký để cài đè bản cũ).
-- **Android: tối ưu pin và bộ nhớ:** dời lịch kiểm tra cập nhật nền sang mỗi 24 giờ khi pin không yếu (tối thiểu 6 giờ giữa các lần tự kiểm tra khi mở app), xả kho từ ngay khi máy thiếu RAM và giữ kho 3 phút khi gõ xen Việt-Hán.
-- **Android: làm rõ chế độ đang bật & gọn Cài đặt:** hiện pill nhỏ `PY ×` / `≈ ×` trên thanh gợi ý, nhãn `Pinyin` trên phím cách, chấm báo trên `⚙`, thu gọn ngăn `⚙` thành 3 ô (`Phồn thể`, `Pinyin`, `Mơ hồ`), thêm nút `!` mở/đóng giải thích ở từng dòng Cài đặt, bỏ chữ `Chỉ` dư thừa ở nhãn `Pinyin (thế Hán)`, bỏ nhấn giữ `EN` đổi bàn phím và cập nhật hướng dẫn sử dụng.
-- **Linux (`fcitx5` + GNOME):** sửa lỗi nhấp nháy khung chọn chữ khi gõ nhanh trên GNOME Shell (`hanime-panel@hantu`) và gia cố tra Đại Từ Điển Phật Học trực tuyến (gom yêu cầu lấy phiên, dùng `expiresIn`, giới hạn 64 KiB, tôn trọng chế độ ẩn danh, giữ vị trí cuộn).
-- **Windows:** chuyển tra Đại Từ Điển Phật Học trực tuyến sang luồng nền riêng với kết nối WinHTTP tái sử dụng (gom yêu cầu rê chuột mới nhất, dùng `expiresIn`, giới hạn 64 KiB, tôn trọng chế độ ẩn danh) và đóng gói mới toàn bộ bộ cài `0.2.17`.
-- **Đa nền tảng:** đồng bộ kho từ điển mới nhất (25/12/2026) trên Android, Windows và Linux.
+- **Android:** Làm mới giao diện cập nhật, thêm nút `Cài ngay` trên thông báo, bật chữ ký APK v3 (giữ nguyên khóa cài đè).
+- **Android:** Tối ưu pin (kiểm tra nền 24 giờ/lần khi pin không yếu, khi mở app cách ít nhất 6 giờ) và xả kho từ khi thiếu RAM.
+- **Android:** Hiện gọn `PY ×` / `≈ ×` và nhãn `Pinyin` trên phím cách; thu gọn ngăn `⚙` (`Phồn thể`, `Pinyin`, `Mơ hồ`); thêm nút `!` giải thích trong Cài đặt; bỏ nhấn giữ `EN` đổi bàn phím và cập nhật hướng dẫn.
+- **Linux:** Sửa lỗi nhấp nháy bảng chọn chữ khi gõ nhanh trên GNOME (`hanime-panel@hantu`).
+- **Windows:** Cải thiện tra từ Phật học trực tuyến trên luồng nền riêng, đóng gói bộ cài mới (có gói delta từ `0.2.14`).
+- **Chung:** Đồng bộ kho từ điển mới (25/12/2026) trên cả 3 nền tảng.
 
 ## 0.2.16
 
